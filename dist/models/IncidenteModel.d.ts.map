@@ -1,0 +1,1 @@
+{"version":3,"file":"IncidenteModel.d.ts","sourceRoot":"","sources":["../../src/models/IncidenteModel.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,uBAAuB,CAAC;AAEvD,qBAAa,cAAc;IACvB,OAAO,CAAC,UAAU,CAAmB;IAErC,cAAc,CAAC,IAAI,EAAE,IAAI,CAAC,SAAS,EAAE,IAAI,GAAG,eAAe,CAAC;IAY5D,MAAM,IAAI,SAAS,EAAE;CAGxB"}

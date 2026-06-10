@@ -1,0 +1,1 @@
+export type EstadoIncidente = "ABIERTO" | "EN PROGRESO" | "FINALIZADO";
